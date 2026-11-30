@@ -1,0 +1,38 @@
+Model Accuracy Results
+======================
+
+===== Logistic Regression =====
+Accuracy: 82.28%
+              precision    recall  f1-score   support
+
+        Fail       0.67      0.92      0.77        26
+        Pass       0.95      0.77      0.85        53
+
+    accuracy                           0.82        79
+   macro avg       0.81      0.85      0.81        79
+weighted avg       0.86      0.82      0.83        79
+
+===== Decision Tree =====
+Accuracy: 87.34%
+              precision    recall  f1-score   support
+
+        Fail       0.74      0.96      0.83        26
+        Pass       0.98      0.83      0.90        53
+
+    accuracy                           0.87        79
+   macro avg       0.86      0.90      0.87        79
+weighted avg       0.90      0.87      0.88        79
+
+===== Random Forest =====
+Accuracy: 88.61%
+              precision    recall  f1-score   support
+
+        Fail       0.79      0.88      0.84        26
+        Pass       0.94      0.89      0.91        53
+
+    accuracy                           0.89        79
+   macro avg       0.87      0.89      0.87        79
+weighted avg       0.89      0.89      0.89        79
+
+Best Model: Random Forest
+At-risk students: 132
