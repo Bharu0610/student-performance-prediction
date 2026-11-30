@@ -33,16 +33,15 @@ Best model: Random Forest. Students predicted as at-risk are exported to `at_ris
 
 ## Graphs
 
-![Confusion Matrix](output/confusion_matrix.png)
-![Feature Importance](output/feature_importance.png)
-![Model Comparison](output/model_comparison.png)
-
+![Confusion Matrix](confusion_matrix.png)
+![Feature Importance](feature_importance.png)
+![Model Comparison](model_comparison.png)
 ## Project Files
 - `main_real.py`: trains the models, saves results and graphs
 - `app_real.py`: Streamlit web app for predicting at-risk students
 - `student-mat.csv`: dataset
 - `at_risk_students.xlsx`: list of students predicted as at-risk
-- `output/`: graphs and results
+- `output/`: - `confusion_matrix.png`, `feature_importance.png`, `model_comparison.png`, `results.txt`: graphs and results
 - `requirements.txt`: required libraries
 
 ## How to Run
